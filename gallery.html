@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coding With Sufiyan</title>
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #d5d2d2;
+    }
+
+    .navber {
+        background-color: #000521;
+        overflow: hidden;
+    }
+
+    .navber ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    .navber ul li {
+        float: left;
+    }
+
+    .navber ul li a {
+        display: block;
+        color: rgb(255, 255, 255);
+        text-align: center;
+        padding: 14px 16px;
+        text-decoration: none;
+    }
+
+    .navber ul li a:hover {
+        color: gray;
+    }
+
+    .heading {
+        text-align: center;
+        margin: 20px;
+        color: #000521;
+        font-size: large;
+    }
+
+    .images {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+        padding: 20px;
+    }
+
+    @media (max-width: 600px) {
+        .images img, .images video {
+            width: 100%;
+            height: auto;
+        }
+    }
+</style>
+
+<body>
+    <div class="navber">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+
+    <div class="heading">
+        <h2>Photos Album</h2>
+    </div>
+
+    <div class="images">
+        <img src="iphone1.webp" alt="iphone1" width="300px" height="400px">
+        <img src="iphone2.webp" alt="iphone2" width="300px" height="400px">
+        <img src="iphone3.jpeg" alt="iphone3" width="300px" height="400px">
+        <img src="iphone4.jpeg" alt="iphone4" width="300px" height="400px">
+        <img src="iphone5.webp" alt="iphone5" width="300px" height="400px">
+        <img src="perfume.webp" alt="perfume" width="300px" height="400px">
+        <img src="about.jpg" alt="perfume" width="300px" height="400px">
+    </div>
+
+    <div class="heading">
+        <h2>Video Album</h2>
+        <video src="video.mp4" controls width="300px" height="400px"></video>
+        <video src="video2.mp4" controls width="300px" height="400px"></video>
+        <video src="video3.mp4" controls width="300px" height="400px"></video>
+        <video src="video4.mp4" controls width="300px" height="400px"></video>
+        <video src="video5.mp4" controls width="300px" height="400px"></video>
+        <video src="Sufiyan2.mp4" controls width="300px" height="400px"></video>
+        <video src="sufiyan3.mp4" controls width="300px" height="400px"></video>
+    </div>
+</body>
+
+</html>
